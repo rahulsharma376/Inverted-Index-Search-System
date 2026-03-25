@@ -1,6 +1,6 @@
 # Inverted Index Search System
 
-A C++ based search system that enables efficient full-text search across a collection of documents using an inverted index data structure and ranking algorithms.
+A C++ based search system that enables efficient full-text search across collection of documents using an inverted index data structure and ranking algorithms.
 
 ## 🚀 Features
 - Efficient keyword-based document retrieval
